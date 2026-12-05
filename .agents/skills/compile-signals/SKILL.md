@@ -35,6 +35,7 @@ For every selected item, generate the following sections in the "CEO Playbook" v
 *   **Summary:** A 1-2 sentence objective description of the content.
 *   **Why it Matters:** The strategic implication. Why should a CEO or builder care? (Connect to macro trends: AI, Finance, Governance).
 *   **My Take:** The user's personal opinion. Bold the core concept (e.g., **"Infrastructure is Strategy."**).
+*   **Style Constraint:** Do **not** use em dashes (`—`) anywhere in the post (frontmatter, intro, or body). Use commas, colons, semicolons, or parentheses instead.
 
 ### 4. Formatting & File Generation
 #### A. Frontmatter
