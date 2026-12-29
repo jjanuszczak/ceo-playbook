@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-09-26T00:20:59.349506Z",
-  "posts": 162,
-  "total_words": 168879,
-  "average_words_per_post": 1042,
-  "average_time_between_posts": "37 days 1 hours",
+  "generated_at": "2026-12-29T05:05:00.084208Z",
+  "posts": 193,
+  "total_words": 212222,
+  "average_words_per_post": 1099,
+  "average_time_between_posts": "32 days 4 hours",
   "first_published": "2011-12-01",
-  "latest_published": "2026-09-25",
+  "latest_published": "2026-12-27",
   "categories": {
     "Energy Transition": 3,
-    "Essays": 3,
-    "Fintech": 17,
-    "Leadership": 3,
+    "Essays": 4,
+    "Fintech": 20,
+    "Leadership": 4,
     "Strategy": 15,
-    "Technology": 31,
-    "Venture Building": 10
+    "Technology": 35,
+    "Venture Building": 11
   },
   "sections": {
     "advisory": {
@@ -21,12 +21,16 @@
       "words": 2543
     },
     "articles": {
-      "posts": 62,
-      "words": 62807
+      "posts": 74,
+      "words": 77248
+    },
+    "books": {
+      "posts": 1,
+      "words": 13
     },
     "lab": {
-      "posts": 25,
-      "words": 26718
+      "posts": 29,
+      "words": 32473
     },
     "portfolio": {
       "posts": 25,
@@ -34,11 +38,11 @@
     },
     "research": {
       "posts": 2,
-      "words": 33331
+      "words": 33298
     },
     "signals": {
-      "posts": 35,
-      "words": 37137
+      "posts": 49,
+      "words": 60304
     },
     "videos": {
       "posts": 9,
@@ -47,17 +51,17 @@
   },
   "tags": {
     "Blockchain": 1,
-    "Digital Finance": 1,
+    "Digital Finance": 2,
     "Regulation": 1,
     "Research": 1,
-    "Stablecoins": 1,
+    "Stablecoins": 2,
     "a16z": 1,
     "agency-banking": 1,
     "aggregation-theory": 1,
     "agritech": 1,
-    "api-economy": 4,
-    "artificial-intelligence": 76,
-    "asset-management": 5,
+    "api-economy": 5,
+    "artificial-intelligence": 94,
+    "asset-management": 6,
     "asynchronous-work": 1,
     "automation": 1,
     "autonomous-finance": 1,
@@ -65,99 +69,99 @@
     "banking-as-a-service": 3,
     "basel-framework": 1,
     "ben-thompson": 5,
-    "blockchain": 9,
+    "blockchain": 11,
     "bnpl": 1,
-    "board-governance": 6,
+    "board-governance": 8,
     "bpm": 1,
     "brand-governance": 1,
-    "capital-allocation": 21,
+    "capital-allocation": 34,
     "cardano": 1,
     "cleantech": 1,
     "corporate-structuring": 1,
-    "credit-scoring": 1,
+    "credit-scoring": 2,
     "crypto-exchange": 1,
     "cybersecurity": 1,
     "data-science": 2,
     "deep-tech": 1,
     "defi": 3,
-    "design-systems": 5,
-    "dev-ops": 6,
-    "digital-assets": 4,
+    "design-systems": 6,
+    "dev-ops": 8,
+    "digital-assets": 5,
     "digital-infrastructure": 1,
-    "digital-transformation": 18,
+    "digital-transformation": 20,
     "digital-twin": 1,
     "e-commerce": 4,
     "ecosystem-design": 5,
     "ekyc": 1,
     "electric-vehicles": 5,
-    "embedded-finance": 18,
-    "energy-markets": 6,
+    "embedded-finance": 19,
+    "energy-markets": 7,
     "enterprise-dlt": 1,
     "erp": 1,
     "ethereum": 1,
-    "financial-inclusion": 9,
+    "financial-inclusion": 10,
     "fintech": 7,
     "foodtech": 1,
-    "git": 3,
-    "go-to-market": 6,
+    "git": 4,
+    "go-to-market": 7,
     "hardware-software-synergy": 1,
     "hr-tech": 1,
-    "hugo": 3,
-    "identity": 1,
-    "incentive-design": 2,
+    "hugo": 4,
+    "identity": 2,
+    "incentive-design": 3,
     "infrastructure": 1,
     "insurtech": 6,
     "kevin-kelly": 2,
-    "knowledge-management": 15,
+    "knowledge-management": 19,
     "leadership": 2,
-    "lending": 6,
-    "logistics": 2,
-    "long-term-thinking": 15,
+    "lending": 8,
+    "logistics": 3,
+    "long-term-thinking": 16,
     "macro-economics": 1,
     "markdown": 1,
-    "mental-models": 9,
+    "mental-models": 14,
     "metamask": 1,
     "mit": 1,
-    "monetary-policy": 3,
-    "money": 1,
+    "monetary-policy": 4,
+    "money": 2,
     "nft": 1,
-    "open-finance": 9,
-    "open-source": 10,
-    "organizational-design": 29,
+    "open-finance": 10,
+    "open-source": 17,
+    "organizational-design": 38,
     "parametric-insurance": 1,
-    "payments": 11,
+    "payments": 14,
     "philippine-banking": 1,
     "philippines": 1,
-    "platform-economics": 24,
-    "podcasts": 4,
+    "platform-economics": 28,
+    "podcasts": 5,
     "prediction-markets": 6,
     "product-management": 1,
-    "productivity": 20,
-    "programming": 6,
+    "productivity": 24,
+    "programming": 7,
     "project-finance": 4,
     "proptech": 2,
     "python": 1,
-    "reading-list": 39,
+    "reading-list": 54,
     "real-estate": 1,
     "real-time-data": 1,
-    "regtech": 3,
+    "regtech": 5,
     "risk-management": 2,
-    "saas": 9,
+    "saas": 10,
     "second-brain": 2,
     "simulation": 2,
     "smb": 9,
-    "software-engineering": 35,
+    "software-engineering": 48,
     "solar": 2,
-    "stablecoins": 11,
+    "stablecoins": 16,
     "strategy": 3,
     "supply-chain": 3,
-    "systems-thinking": 62,
+    "systems-thinking": 80,
     "taxonomy": 4,
-    "tokenization": 7,
-    "venture-building": 27,
-    "venture-capital": 13,
+    "tokenization": 11,
+    "venture-building": 35,
+    "venture-capital": 14,
     "vertical-integration": 1,
-    "wealth-management": 2,
+    "wealth-management": 3,
     "web3": 7
   },
   "years": {
@@ -199,215 +203,213 @@
     },
     "2025": {
       "posts": 15,
-      "words": 18375
+      "words": 18409
     },
     "2026": {
-      "posts": 94,
-      "words": 133309
+      "posts": 119,
+      "words": 173499
     }
   },
   "recent": [
     {
-      "title": "Better Agents Need a Loss Function",
-      "date": "2026-09-25T00:00:00Z",
-      "section": "lab",
-      "categories": [
-        "Technology"
-      ],
-      "tags": [
-        "artificial-intelligence",
-        "software-engineering",
-        "systems-thinking",
-        "productivity",
-        "dev-ops"
-      ],
-      "draft": false,
-      "word_count": 2039,
-      "url": "https://arxiv.org/abs/2406.12045",
-      "site_url": "/lab/better-agents-need-a-loss-function/",
-      "source": "content/lab/better-agents-need-a-loss-function/index.md"
-    },
-    {
-      "title": "Thought Is the Ultimate UI",
-      "date": "2026-09-22T00:00:00Z",
-      "section": "articles",
-      "categories": [
-        "Technology"
-      ],
-      "tags": [
-        "artificial-intelligence",
-        "design-systems",
-        "systems-thinking",
-        "software-engineering",
-        "digital-transformation"
-      ],
-      "draft": false,
-      "word_count": 1893,
-      "url": "https://www.nature.com/articles/s41586-023-06443-4",
-      "site_url": "/articles/thought-is-the-ultimate-ui/",
-      "source": "content/articles/thought-is-the-ultimate-ui/index.md"
-    },
-    {
-      "title": "Signals: Week 38, 2026",
-      "date": "2026-09-20T06:30:00+08:00",
+      "title": "Signals: Week 52, 2026",
+      "date": "2026-12-27T07:00:00+08:00",
       "section": "signals",
       "tags": [
         "reading-list",
         "artificial-intelligence",
         "software-engineering",
-        "embedded-finance",
-        "stablecoins",
-        "systems-thinking",
-        "capital-allocation"
-      ],
-      "draft": false,
-      "word_count": 1888,
-      "url": "/signals/signals-week-38-2026/",
-      "site_url": "/signals/signals-week-38-2026/",
-      "source": "content/signals/signals-week-38-2026/index.md"
-    },
-    {
-      "title": "The Presentation Is Not the Product. The System Is.",
-      "date": "2026-09-17T00:00:00Z",
-      "section": "lab",
-      "categories": [
-        "Technology"
-      ],
-      "tags": [
-        "artificial-intelligence",
-        "knowledge-management",
-        "design-systems",
-        "systems-thinking",
-        "software-engineering",
-        "open-source"
-      ],
-      "draft": false,
-      "word_count": 1128,
-      "url": "https://claude.com/blog/cowork-is-now-claude",
-      "site_url": "/lab/presentation-system-not-product/",
-      "source": "content/lab/presentation-system-not-product/index.md"
-    },
-    {
-      "title": "$10 Million Inbox",
-      "date": "2026-09-13T00:00:00Z",
-      "section": "articles",
-      "categories": [
-        "Strategy"
-      ],
-      "tags": [
-        "artificial-intelligence",
-        "knowledge-management",
-        "long-term-thinking",
-        "systems-thinking",
         "capital-allocation",
-        "digital-transformation"
-      ],
-      "draft": false,
-      "word_count": 1463,
-      "url": "https://arstechnica.com/tech-policy/2026/09/panic-builds-over-bankrupt-spirits-looming-data-sale-to-google/",
-      "site_url": "/articles/10-million-inbox/",
-      "source": "content/articles/10-million-inbox/index.md"
-    },
-    {
-      "title": "Signals: Week 37, 2026",
-      "date": "2026-09-13T06:30:00+08:00",
-      "section": "signals",
-      "tags": [
-        "reading-list",
-        "artificial-intelligence",
-        "systems-thinking",
-        "software-engineering",
         "organizational-design",
-        "tokenization",
-        "venture-building"
+        "mental-models",
+        "digital-assets"
       ],
       "draft": false,
-      "word_count": 1964,
-      "url": "/signals/signals-week-37-2026/",
-      "site_url": "/signals/signals-week-37-2026/",
-      "source": "content/signals/signals-week-37-2026/index.md"
+      "word_count": 1432,
+      "url": "/signals/signals-week-52-2026/",
+      "site_url": "/signals/signals-week-52-2026/",
+      "source": "content/signals/signals-week-52-2026/index.md"
     },
     {
-      "title": "Tokenization Is the Capital Markets Upgrade",
-      "date": "2026-09-07T00:00:00Z",
+      "title": "The 2026 Strategy Playlist: 10 Podcast Episodes on Building What Comes Next",
+      "date": "2026-12-26T00:00:00Z",
       "section": "articles",
       "categories": [
-        "Fintech"
+        "Essays"
       ],
-      "tags": [
-        "tokenization",
-        "digital-assets",
-        "blockchain",
-        "capital-allocation",
-        "asset-management",
-        "stablecoins",
-        "systems-thinking"
-      ],
-      "draft": false,
-      "word_count": 2448,
-      "url": "https://www.bcg.com/publications/2026/an-imperative-for-growth-and-the-new-economics-of-asset-management",
-      "site_url": "/articles/tokenization-is-the-capital-markets-upgrade/",
-      "source": "content/articles/tokenization-is-the-capital-markets-upgrade/index.md"
-    },
-    {
-      "title": "Signals: Week 36, 2026",
-      "date": "2026-09-06T06:30:00+08:00",
-      "section": "signals",
       "tags": [
         "reading-list",
+        "podcasts",
+        "venture-building",
         "artificial-intelligence",
-        "systems-thinking",
-        "organizational-design",
-        "tokenization",
-        "software-engineering",
-        "venture-building"
+        "long-term-thinking"
       ],
       "draft": false,
-      "word_count": 1648,
-      "url": "/signals/signals-week-36-2026/",
-      "site_url": "/signals/signals-week-36-2026/",
-      "source": "content/signals/signals-week-36-2026/index.md"
+      "word_count": 1828,
+      "url": "/articles/top-podcasts-2026/",
+      "site_url": "/articles/top-podcasts-2026/",
+      "source": "content/articles/top-podcasts-2026/index.md"
     },
     {
-      "title": "Acqui-Hiring Is Now a Leadership Strategy",
-      "date": "2026-09-01T00:00:00Z",
+      "title": "I Spent Years in the Boardroom. This Year, I Moved Into the Engine Room.",
+      "date": "2026-12-20T00:00:00Z",
       "section": "articles",
       "categories": [
         "Leadership"
       ],
       "tags": [
         "artificial-intelligence",
-        "organizational-design",
-        "venture-building",
-        "venture-capital",
-        "capital-allocation",
-        "systems-thinking"
+        "systems-thinking",
+        "software-engineering",
+        "open-source",
+        "digital-transformation",
+        "knowledge-management",
+        "board-governance"
       ],
       "draft": false,
-      "word_count": 1792,
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2024/01/ftc-launches-inquiry-generative-ai-investments-partnerships",
-      "site_url": "/articles/acqui-hiring-as-a-people-strategy/",
-      "source": "content/articles/acqui-hiring-as-a-people-strategy/index.md"
+      "word_count": 1609,
+      "url": "https://github.com/jjanuszczak/hugo-site-tools",
+      "site_url": "/articles/engine-room/",
+      "source": "content/articles/engine-room/index.md"
     },
     {
-      "title": "Signals: Week 35, 2026",
-      "date": "2026-08-30T00:00:00Z",
+      "title": "Signals: Week 51, 2026",
+      "date": "2026-12-20T07:00:00+08:00",
       "section": "signals",
       "tags": [
         "reading-list",
         "artificial-intelligence",
-        "venture-building",
-        "organizational-design",
-        "productivity",
-        "saas",
-        "platform-economics",
-        "defi"
+        "software-engineering",
+        "stablecoins",
+        "capital-allocation",
+        "systems-thinking",
+        "organizational-design"
       ],
       "draft": false,
-      "word_count": 1369,
-      "url": "/signals/signals-week-35-2026/",
-      "site_url": "/signals/signals-week-35-2026/",
-      "source": "content/signals/signals-week-35-2026/index.md"
+      "word_count": 1499,
+      "url": "/signals/signals-week-51-2026/",
+      "site_url": "/signals/signals-week-51-2026/",
+      "source": "content/signals/signals-week-51-2026/index.md"
+    },
+    {
+      "title": "Signals: Week 50, 2026",
+      "date": "2026-12-13T07:00:00+08:00",
+      "section": "signals",
+      "tags": [
+        "reading-list",
+        "artificial-intelligence",
+        "organizational-design",
+        "stablecoins",
+        "payments",
+        "venture-building",
+        "systems-thinking",
+        "mental-models"
+      ],
+      "draft": false,
+      "word_count": 1448,
+      "url": "/signals/signals-week-50-2026/",
+      "site_url": "/signals/signals-week-50-2026/",
+      "source": "content/signals/signals-week-50-2026/index.md"
+    },
+    {
+      "title": "Signals: Week 49, 2026",
+      "date": "2026-12-06T07:00:00+08:00",
+      "section": "signals",
+      "tags": [
+        "reading-list",
+        "stablecoins",
+        "tokenization",
+        "capital-allocation",
+        "incentive-design",
+        "platform-economics",
+        "systems-thinking",
+        "mental-models"
+      ],
+      "draft": false,
+      "word_count": 1325,
+      "url": "/signals/signals-week-49-2026/",
+      "site_url": "/signals/signals-week-49-2026/",
+      "source": "content/signals/signals-week-49-2026/index.md"
+    },
+    {
+      "title": "Signals: Week 48, 2026",
+      "date": "2026-11-29T07:00:00+08:00",
+      "section": "signals",
+      "tags": [
+        "reading-list",
+        "artificial-intelligence",
+        "organizational-design",
+        "software-engineering",
+        "knowledge-management",
+        "board-governance",
+        "open-source",
+        "systems-thinking"
+      ],
+      "draft": false,
+      "word_count": 1379,
+      "url": "/signals/signals-week-48-2026/",
+      "site_url": "/signals/signals-week-48-2026/",
+      "source": "content/signals/signals-week-48-2026/index.md"
+    },
+    {
+      "title": "Why SQLite Beats the Filesystem on Small Blobs (And Why Git Doesn't Need It)",
+      "date": "2026-11-25T08:24:46+08:00",
+      "section": "lab",
+      "categories": [
+        "Technology"
+      ],
+      "tags": [
+        "git",
+        "software-engineering",
+        "systems-thinking",
+        "programming",
+        "open-source",
+        "mental-models"
+      ],
+      "draft": false,
+      "word_count": 2039,
+      "url": "https://fossil-scm.org/home/doc/trunk/www/hundredandone.md",
+      "site_url": "/lab/sqlite-filesystem-git-storage/",
+      "source": "content/lab/sqlite-filesystem-git-storage/index.md"
+    },
+    {
+      "title": "Signals: Week 47, 2026",
+      "date": "2026-11-22T07:00:00+08:00",
+      "section": "signals",
+      "tags": [
+        "reading-list",
+        "artificial-intelligence",
+        "software-engineering",
+        "capital-allocation",
+        "venture-building",
+        "systems-thinking",
+        "platform-economics"
+      ],
+      "draft": false,
+      "word_count": 2115,
+      "url": "/signals/signals-week-47-2026/",
+      "site_url": "/signals/signals-week-47-2026/",
+      "source": "content/signals/signals-week-47-2026/index.md"
+    },
+    {
+      "title": "Trust as Infrastructure: Why Compliance is Fintech’s Ultimate Growth Engine",
+      "date": "2026-11-15T00:00:00Z",
+      "section": "articles",
+      "categories": [
+        "Fintech"
+      ],
+      "tags": [
+        "embedded-finance",
+        "regtech",
+        "digital-transformation",
+        "systems-thinking",
+        "identity"
+      ],
+      "draft": false,
+      "word_count": 959,
+      "url": "https://www.officialgazette.gov.ph/downloads/2024/07jul/20240720-RA-12010-FRM.pdf",
+      "site_url": "/articles/trust-as-infrastructure/",
+      "source": "content/articles/trust-as-infrastructure/index.md"
     }
   ]
 }
