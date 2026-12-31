@@ -492,3 +492,215 @@ html.dark .copy-page-menu-item small,
 html.dark .copy-page-menu-icon {
   color: rgb(var(--color-neutral-400));
 }
+
+.kit-subscribe-card {
+  padding: 1.25rem;
+  border: 1px solid rgba(120, 120, 120, 0.2);
+  border-radius: 0.75rem;
+  background: rgba(120, 120, 120, 0.1);
+  text-align: center;
+}
+
+.kit-subscribe-intro {
+  margin-bottom: 1.5rem;
+}
+
+.kit-subscribe-card:has(form[hidden]) .kit-subscribe-intro {
+  display: none;
+}
+
+.kit-subscribe-icon {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  margin: 0 auto 1rem;
+  place-items: center;
+  border-radius: 50%;
+  color: #5aaeff;
+  background: rgba(22, 119, 190, 0.18);
+}
+
+.kit-subscribe-icon svg {
+  width: 1.5rem;
+}
+
+.kit-subscribe-intro h3 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.kit-subscribe-intro p {
+  max-width: 600px;
+  margin: 0 auto;
+  opacity: 0.8;
+}
+
+.kit-subscribe-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.kit-subscribe--inline .kit-subscribe-controls {
+  max-width: 550px;
+  margin-inline: auto;
+  justify-content: center;
+}
+
+.kit-subscribe--footer .kit-subscribe-controls {
+  flex-direction: column;
+}
+
+.kit-subscribe input {
+  flex: 1 1 13rem;
+  min-width: 0;
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid rgb(var(--color-neutral-400));
+  border-radius: 0.5rem;
+  color: inherit;
+  background: transparent;
+}
+
+.kit-subscribe--footer input {
+  flex: auto;
+}
+
+.kit-subscribe button {
+  padding: 0.65rem 1.25rem;
+  border-radius: 0.5rem;
+  color: white;
+  background: #1268a5;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.kit-subscribe button:hover {
+  background: #0e578d;
+}
+
+.kit-subscribe button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.kit-subscribe-note,
+.kit-subscribe-error,
+.kit-subscribe-success {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.kit-subscribe-note {
+  margin-top: 0.85rem;
+  opacity: 0.8;
+}
+
+.kit-subscribe-error:not(:empty) {
+  margin-top: 0.75rem;
+  font-weight: 600;
+}
+
+.kit-subscribe-success:not(:empty) {
+  font-weight: 600;
+}
+
+.subscribe-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(calc(100% - 2rem), 33rem);
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid rgb(var(--color-neutral-600));
+  border-radius: 1rem;
+  color: #f7f9fc;
+  background: radial-gradient(ellipse at top right, #173e59, transparent 62%), #101d2a;
+  box-shadow: 0 1.5rem 4.5rem rgb(0 0 0 / 0.35);
+  color-scheme: dark;
+}
+
+.subscribe-dialog::backdrop {
+  background: rgb(6 11 17 / 0.75);
+  backdrop-filter: blur(5px);
+}
+
+html:has(.subscribe-dialog[open]) {
+  overflow: hidden;
+}
+
+.subscribe-brand {
+  margin-bottom: 0.85rem;
+  color: #a6cdeb;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.subscribe-dialog h2 {
+  margin: 0 1.25rem 0.75rem 0;
+  font-size: clamp(1.65rem, 5vw, 2.25rem);
+  font-weight: 750;
+  line-height: 1.12;
+}
+
+.subscribe-dialog [id="subscribe-description"] {
+  color: #cbd7e1;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.kit-subscribe--dialog {
+  margin-top: 1.5rem;
+}
+
+.subscribe-close,
+.subscribe-dismiss {
+  min-height: 2.75rem;
+  color: #d3e3ef;
+  cursor: pointer;
+}
+
+.subscribe-close {
+  position: absolute;
+  top: 0.625rem;
+  right: 0.625rem;
+  min-width: 2.75rem;
+  border-radius: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.subscribe-dismiss {
+  margin-top: 0.5rem;
+  padding-inline-end: 0.5rem;
+  font-size: 0.875rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.kit-subscribe :focus-visible,
+.subscribe-dialog :focus-visible {
+  outline: 2px solid #509edf;
+  outline-offset: 3px;
+}
+
+@media (max-width: 37rem) {
+  .kit-subscribe--dialog .kit-subscribe-controls {
+    flex-direction: column;
+  }
+
+  .kit-subscribe--dialog input {
+    flex: auto;
+  }
+}
+
+@media print {
+  .subscribe-dialog {
+    display: none;
+  }
+}

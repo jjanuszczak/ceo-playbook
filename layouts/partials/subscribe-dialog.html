@@ -1,0 +1,8 @@
+<dialog class="subscribe-dialog" aria-labelledby="subscribe-title" aria-describedby="subscribe-description">
+  <button type="button" class="subscribe-close" data-subscribe-close aria-label="Close Signals signup" autofocus>×</button>
+  <p class="subscribe-brand">Signals</p>
+  <h2 id="subscribe-title">What’s worth your attention this week?</h2>
+  <p id="subscribe-description">I share the few things I’ve read on technology, capital, and leadership that are worth your time, with a short note on why each matters.</p>
+  {{ partial "kit-subscribe-form.html" (dict "variant" "dialog" "placeholder" "Your email address" "note" "Weekly or every other week. Unsubscribe anytime.") }}
+  <button type="button" class="subscribe-dismiss" data-subscribe-close>No thanks, keep reading</button>
+</dialog>
