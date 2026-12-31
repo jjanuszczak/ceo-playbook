@@ -1,0 +1,18 @@
+{{ $kit := site.Params.kit }}
+{{ $variant := .variant }}
+<div class="kit-subscribe kit-subscribe--{{ $variant }}">
+  <form
+    data-kit-subscribe
+    action="https://app.kit.com/forms/{{ $kit.formID }}/subscriptions"
+    method="post"
+    data-sv-form="{{ $kit.formID }}"
+    data-uid="{{ $kit.uid }}">
+    <div class="kit-subscribe-controls">
+      <input type="email" name="email_address" aria-label="Email address" autocomplete="email" placeholder="{{ .placeholder | default "exec@company.com" }}" required>
+      <button type="submit">{{ .button | default "Get Signals" }}</button>
+    </div>
+    <p class="kit-subscribe-error" data-kit-error role="alert"></p>
+    {{ with .note }}<p class="kit-subscribe-note">{{ . }}</p>{{ end }}
+  </form>
+  <p class="kit-subscribe-success" data-kit-success role="status" tabindex="-1"></p>
+</div>

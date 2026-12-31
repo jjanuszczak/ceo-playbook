@@ -1,0 +1,8 @@
+<dialog class="subscribe-dialog" aria-labelledby="subscribe-title" aria-describedby="subscribe-description">
+  <button type="button" class="subscribe-close" data-subscribe-close aria-label="Close subscription prompt" autofocus>×</button>
+  <p class="subscribe-brand">The CEO Playbook</p>
+  <h2 id="subscribe-title">Know when to invest, build, or walk away.</h2>
+  <p id="subscribe-description">I write about where AI pays off, how fintech businesses make money, and what it takes to scale a venture. Get Signals in your inbox, with my take on what’s changing and what it means for the decisions you make.</p>
+  {{ partial "kit-subscribe-form.html" (dict "variant" "dialog" "placeholder" "Your email address" "button" "Subscribe" "note" "Weekly or every other week. Unsubscribe anytime.") }}
+  <button type="button" class="subscribe-dismiss" data-subscribe-close>No thanks, keep reading</button>
+</dialog>

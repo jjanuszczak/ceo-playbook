@@ -66,6 +66,11 @@
         </div>
       {{ end }}
     {{ end }}
+    {{ if and .IsPage (in (slice "articles" "signals") .Section) }}
+      {{ partial "subscribe-dialog.html" . }}
+    {{ end }}
+    {{ $subscribeJS := resources.Get "js/subscribe.js" | resources.Minify | resources.Fingerprint }}
+    <script defer src="{{ $subscribeJS.RelPermalink }}" integrity="{{ $subscribeJS.Data.Integrity }}"></script>
   </body>
   {{ if site.Params.buymeacoffee.globalWidget | default false }}
     <script
