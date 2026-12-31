@@ -15,7 +15,7 @@ tags:
   - "long-term-thinking"
 showReadingTime: false
 showTableOfContents: true
-draft: true
+draft: false
 status: agent-pending
 about:
   - name: "Artificial intelligence"
@@ -45,12 +45,12 @@ Every year-end review tempts you to smooth over the noise and pretend you had a 
 This was the year I stopped treating AI and new market infrastructure as boardroom discussion topics and turned my own workflow into a live R&D lab. Writing every week forced me to test what actually held up under operational pressure and what collapsed on contact with reality.
 
 {{< quick-answer >}}
-In 2026, I published 112 entries totaling 170,680 words across articles, Engine Room lab notes, deep research reports, videos, and 49 weekly Signals editions. Across both my own writing and the market trends tracked in Signals, one conclusion stands out: production has become cheap, so durable advantage now sits in verification, data contracts, owned context, and real-world infrastructure.
+In 2026, I published 112 entries totaling 170,680 words across articles, "engine room" lab notes, deep research reports, videos, and weekly Signals editions. Across both my own writing and the market trends tracked in Signals, one conclusion stands out: production has become cheap, so durable advantage now sits in verification, data contracts, owned context, and real-world infrastructure.
 {{< /quick-answer >}}
 
 ## What Do the 2026 Publishing Numbers Show?
 
-Using [Hugo Site Tools (`hs`)]({{< ref "lab/hugo-site-tools" >}}) to audit the repository through December 29, 2026, the site's output for the year breaks down as follows:
+Using my own AI generated [tools]({{< ref "lab/hugo-site-tools" >}}) to audit the repository through December 29, 2026, the site's output for the year breaks down as follows:
 
 | Section | Published Entries (2026) | Total Words | Average Words / Entry |
 | :--- | :---: | :---: | :---: |
@@ -66,7 +66,7 @@ That volume was not the result of chasing a content calendar. It came from runni
 
 ### Breakdown by Category
 
-Across the 63 categorized entries (excluding 46 uncategorized *Signals* editions and 3 uncategorized Lab, Portfolio, and Book entries), **Technology** led by post count (31 posts, 38,858 words), while **Fintech** nearly matched it in total word volume (11 posts, 37,903 words) due to the 26,141-word stablecoins research report.
+Across the 63 categorized entries (excluding 46 uncategorized entries), **Technology** led by post count (31 posts, 38,858 words), while **Fintech** nearly matched it in total word volume (11 posts, 37,903 words) due to the 26,141-word stablecoins research report.
 
 {{< chart >}}
 type: 'bar',
@@ -173,7 +173,7 @@ options: {
 
 ## What Were the Dominant Themes in My 2026 Writing?
 
-Across the 34 articles, 21 Lab dispatches, 2 research reports, and 4 videos published this year, my writing converged around four interconnected themes.
+Across the 34 articles, 21 engine room dispatches, 2 research reports, and 4 videos published this year, my writing converged around four interconnected themes.
 
 ### 1. From Vibe Coding to Agentic Engineering and Contracts
 
@@ -203,9 +203,9 @@ If AI makes generating words effortless, it also floods every feed with derivati
 
 **What it means and my take:** Attention and context are scarce assets. Leaders who own their information pipelines and structure their institutional memory will out-think those who outsource reading and judgment to generic summaries.
 
-## What Market Trends Emerged Across 49 Weeks of Signals?
+## What Market Trends Emerged Across 52 Weeks of Signals?
 
-Publishing 49 weekly editions of *Signals* (60,304 words of curated market synthesis) offered a real-time barometer of where operator and investor sentiment actually moved over the year. Four macro trends dominated the stream.
+Publishing 49 weekly editions of *Signals* (I missed a few weeks while on vacation, but in any event I still managed 60,304 words of curated market synthesis) offered a real-time barometer of where operator and investor sentiment actually moved over the year. Four macro trends dominated the stream.
 
 ### 1. The Harness Beat the Model While Enterprise AI Hit Pilot Purgatory
 
@@ -225,7 +225,7 @@ As hundreds of billions in AI capex collided with grid and hardware constraints,
 
 **My overall take on 2026 market trends:** The market spent 2026 shedding its illusions. Hype around effortless AI transformation gave way to hard engineering questions about harnesses, governance, energy, and settlement rails. Operators who stayed grounded in unit economics and system architecture quietly pulled ahead.
 
-## What Are the Succinct Insights from 2026?
+## What Are the Overall Insights from 2026?
 
 If I distill 170,680 words into three durable insights from 2026, they are:
 
@@ -256,3 +256,5 @@ Based on the patterns captured across this year's articles and Signals, five shi
   Key shifts to watch in 2027 include the move from seat-based AI tools to accountable agent harnesses, agentic commerce and stablecoin rails pressuring banking margins, a capex-to-cashflow reckoning in AI, physical energy constraints shaping growth, and a growing premium on owned distribution and institutional memory.
   {{% /faq-item %}}
 {{< /faq >}}
+
+*Featured image by [Animal Planet](https://pixabay.com/users/animalplanetearth-17944309/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=9994642) from [Pixabay](https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=9994642)*
